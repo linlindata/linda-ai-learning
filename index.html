@@ -44,4 +44,30 @@ function recordToolSearch(){let q=$('toolq').value.trim().toLowerCase();if(!q||q
 function renderSearchRank(){let el=$('searchRank');if(el)el.innerHTML=Object.entries(searchStats).sort((a,b)=>b[1]-a[1]).slice(0,10).map(([q,n])=>'<p>'+esc(q)+' · '+n+' 次</p>').join('')||'<p>尚無搜尋紀錄。</p>'}
 function timelineView(){window.scrollTo(0,0);$('main').innerHTML='<section class="hero"><h1>AI 情報時間軸</h1><p>依新聞發布日期整理，並非完整技術發明史。</p></section><div id="timeline">讀取中…</div>';let el=$('timeline');fetch('ai-news.json').then(r=>{if(!r.ok)throw Error();return r.json()}).then(d=>{if(!el.isConnected)return;let groups={};for(let x of d.items){if(!/^https:\/\//.test(x.url))continue;let k=new Date(x.date).toLocaleDateString('sv-SE',{timeZone:'Asia/Taipei'});(groups[k]??=[]).push(x)}el.innerHTML=Object.keys(groups).sort().reverse().map(k=>'<section><h2>'+esc(k)+'</h2>'+groups[k].map(x=>'<article class="intel-item"><small>'+esc(x.cat)+' · '+esc(x.source)+'</small><h3><a href="'+esc(x.url)+'" target="_blank" rel="noopener">'+esc(x.title)+'</a></h3></article>').join('')+'</section>').join('')}).catch(()=>{if(el.isConnected)el.textContent='資料暫時無法讀取'})}
 const timelineGo=go;go=function(i){timelineGo(i);if(i===0){let b=document.createElement('button');b.textContent='AI 情報時間軸 →';b.className='primary';b.onclick=timelineView;let s=$('main').querySelector('.daily-dash');if(s)s.appendChild(b)}};go(0);
+</script><script>
+const toolDetails={
+'ChatGPT':['文字整理、資料分析、構思','通用助理；重要數字需驗證'],
+'Claude':['長文件整理、程式碼分析','長文件工作；注意上下文限制'],
+'Gemini':['多模態研究、Google 生態','跨文件研究；確認帳號功能'],
+'Cursor':['程式碼修改、專案開發','需要理解程式碼與測試'],
+'n8n':['API 串接、定時工作流程','自架仍需主機與維護'],
+'Dify':['知識庫、AI 工作流程','模型與部署可能另有成本'],
+'NotebookLM':['文件摘要、來源導向研究','答案仍需核對原文'],
+'Perplexity':['網路資料搜尋、研究','核對引用來源'],
+'Ollama':['本機模型推論','需要足夠硬體資源'],
+'LM Studio':['本機模型圖形介面','模型授權與硬體需求需確認'],
+'Canva':['簡報、社群素材','部分素材與功能可能付費'],
+'ComfyUI':['節點式影像生成','需要模型及硬體設定'],
+'GitHub Copilot':['程式碼補全、開發協助','需測試生成程式'],
+'Make':['跨應用自動化','注意操作次數限制'],
+'Flowise':['視覺化 LLM 流程','需設定模型及資料來源'],
+'Elicit':['論文搜尋與研究整理','核對原始論文'],
+'Semantic Scholar':['學術文獻搜尋','並非所有全文均可取得'],
+'Runway':['影片生成及編輯','注意額度與授權'],
+'Pika':['短影片生成','注意額度與授權'],
+'Adobe Firefly':['生成式視覺設計','確認使用方案與授權'],
+'v0':['介面原型與程式碼','部署前需測試'],
+'Lovable':['網站原型開發','確認部署及使用額度']};
+const richerFilter=filterTools;filterTools=function(){richerFilter();let q=$('toolq').value.toLowerCase(),c=$('toolcat').value;let a=toolCatalog.filter(t=>(c==='全部'||t[1]===c)&&(t.join(' ')+(toolDetails[t[0]]||[]).join(' ')).toLowerCase().includes(q));$('toolresults').innerHTML='<p><small>符合 '+a.length+' 款工具</small></p>'+a.map(t=>'<article class="intel-item"><small>'+esc(t[1])+'</small><h3>'+esc(t[0])+'</h3><p>'+esc(toolDetails[t[0]]?.[0]||t[1])+'</p><small>使用注意：'+esc(toolDetails[t[0]]?.[1]||'請確認官方說明')+'</small><p><a href="'+esc(t[2])+'" target="_blank" rel="noopener">官方網站與方案 ↗</a></p></article>').join('')};
+const cleanGo=go;go=function(i){cleanGo(i);if(i!==0)return;let m=$('main');let sections=[...m.children];let hero=sections.find(x=>x.classList.contains('hero'));let daily=sections.find(x=>x.classList.contains('daily-dash'));let study=sections.find(x=>x.textContent.includes('今日學習導航'));let research=sections.find(x=>x.textContent.includes('顧問級實戰研究室'));let s=document.createElement('section');s.innerHTML='<small>EXPLORE</small><h2>探索與知識管理</h2><div class="daily-links"><button onclick="radarView()">技術趨勢與週報</button><button onclick="vendorView()">AI 廠商動態</button><button onclick="toolsView()">工具搜尋與比較</button><button onclick="knowledgeView()">專業術語百科</button><button onclick="go(3)">知識筆記</button><button onclick="go(4)">實戰專案</button></div>';m.replaceChildren(...[hero,daily,study,s,research].filter(Boolean))};go(0);
 </script></html>
