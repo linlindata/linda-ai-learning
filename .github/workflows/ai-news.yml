@@ -1,6 +1,10 @@
 name: Refresh AI intelligence
 on:
   workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/ai-news.yml'
+      - 'scripts/refresh_ai_news.py'
   schedule:
     - cron: '17 * * * *'
 permissions:
