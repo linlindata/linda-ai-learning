@@ -1,12 +1,110 @@
 {
-  "updated": "2026-12-12T10:03:05.142941+00:00",
+  "updated": "2026-12-13T01:09:23.487166+00:00",
   "errors": [],
   "items": [
+    {
+      "title": "企業砸重金導入 AI 近七成難換算具體財務回報 - 商傳媒",
+      "url": "https://news.google.com/rss/articles/CBMi0gJBVV95cUxNbC11SnlkYXY4M0Z4eTJQOEVRZEc1UXM5b2JfcjZsa2ZDd210Q01pWHVSQkM3Tzk3eVhVT0FsOHNmc2xuVTBkaGtIN2xjek1mQWVGTnJDQ3ExOUFuaDZRUUt4dHR1SkMzZVZ1OVFSOWhpaEs2cTQ3aUg5ZHd2aElrUExQc3pTd2czUjBWQ2l4Nm12bDhPX1EtOU9wdEtuVG12dFdrNEppUjdfR1BZRkp2cjFJVjdlWm1KOFc3LUU0UGoyNFRvelBxUUlrNnkwd05KaTVVaXBoOHpBblBFdV9BR3hYaDJqenoxQks1MjN3QlVkRGJjX3ZEUW1xS2czd2JjQWViVmFRUmhHWFBTaGhkdzhMd0RPNE8zMDd0bkRrLUszUUZvTGVUa2hkQ0ZSWi1jY2Exak9jeVg4U2FSRW1TSDZXZU8wRlEyRzA2MXdfMWlodw?oc=5",
+      "date": "2026-12-12T18:39:38+00:00",
+      "source": "商傳媒",
+      "cat": "企業應用"
+    },
+    {
+      "title": "甲骨文推私有化AI平台 支援離線部署Agent保障企業隱私 - 商傳媒",
+      "url": "https://news.google.com/rss/articles/CBMi7AJBVV95cUxOMHhOdkY5T2NrZElCNmtrUnpHSlpXLWhyT21laHR3Q2ZrUFNJNE1ta3l3Z0JMdXdaby0yQnM2dGx5T0lSbGRwcTBVOVp1MnMtU19MQUg4LTcwdmpnWkJoR0tSVHF0N2k2RGdPOTRxVERfQ0JTUFBwdGJRVGVEeDFLQ2R3ZlhxYkRrZkRsZHhHOF8wUm0wV1QyMEFvWXVyanVudlZjZzF2ellJYTM1WFJxVmk2aEk1YUV2Z1ZiMm9TQ01FM0xiYVlZd3NMVGp4N3pmUkNlbzNXSDVuNlJTR1Frdzc0TmRzT01CUERFeUNpT0hwM2Etb200YUh2eEl0TlZoaWNZcEFsQXRRYm9MdFIzWmJ6X1VpV3VhX1pCWE9OcDJ4R2xEeFZVd3YtVDR4ZHVFQktybXI1d1EtUnZoTklRMVp3NkJ5RkFpaHBDcTJ2RGl5T3k3REZoS2VuN3M2WnJSNWp6N2RsUGFVcDZw?oc=5",
+      "date": "2026-12-12T18:28:14+00:00",
+      "source": "商傳媒",
+      "cat": "Agent 與 MCP"
+    },
+    {
+      "title": "甲骨文擴大企業級AI布局 開放導入開源模型並支援國防雲端 - 商傳媒",
+      "url": "https://news.google.com/rss/articles/CBMilgNBVV95cUxPZk1WaEZfNVE5d2JyX0NwdGpvb1lSMXVNUTY1d2ticFpnWk9KM3FGbW5zSWtwTm4yTHlGOEY1ZjZtbU02OW1jOGhHbjFKdTlZc3ZvVlY3d29qc1FFVXRJX2JBX1U4dUhOd1RvSmZxNnhFRmdNTVdSQ3M5dENSVndrZmFubUdabW1haFA2TVIxUEFCMUVkUU1pRHRzeFF5OGFOcjJheGl5YS11UVlHaS1OU0ZOLVRDZlRZRklpMm9ySlo0VHk2RTA5S05HNGp3RW5ScGxxT3JrNV96TlBTTGFQc3pSa0FSRGRHcFdYdTRPTDhlZzBST2ZYQ1UyT2RSbG5rR0Y5X1pkWnh2RkxNOW14N3o4VjlaUzh1NXE3TWxZdlJuUkFfLW0tYTd5SzU5YW9ORU1JWVpJb0dCRk56Vm9YR2ktYmpqNmI0SGYyb1VmeXRuRUhEU2JUanFSaWhuRVZ3ck5hTXJoQThyM1NQeXNYRENVaDAwMkY3OVZqNkJDcVBFbl9qWjlEV1FwaGlqQ3kybEE4bjdn?oc=5",
+      "date": "2026-12-12T18:10:34+00:00",
+      "source": "商傳媒",
+      "cat": "企業應用"
+    },
+    {
+      "title": "企業導入AI Agent逾半卡關 專家揭防護機制與成本痛點 - 商傳媒",
+      "url": "https://news.google.com/rss/articles/CBMi5AJBVV95cUxQVnhGaHlpN0g4UE5PR2xhdjZMcGxTNWt1WThPQkM0VWdRM2dtQ3VveGxfaWx6a2RRYkJvTjhMYTFiYWRzZ0lxTWZ6dkdNZjZkTFMwMU9MSXh5Rzc4RzJHcVVYUWNYc2E3TldXU0ozcHZIRElXckdiUHhaeGc5YXB5dTliZkI2SWtwQXVocXJpVjE4Y2h2eGRYYnE3T1I2am5Uejc5X0t2RlY1QVdfelFzcU5MaENscHFpWk1rUEdfZU5zTDluRlZSZEg5OHpxN0dCU0xvZnE2Ym9oU0FJd2NfcnhTQ2FwRWVSUzdJQ2RrOS1oMWprNm1lcGtWZF9pbjFFSE9WeHNhRkJUcXBHNVI1Vlp6bnhOUnVURk9OcE9NOVpSSFBIZ1JYajRVUURtVzA2ZTNHWDNDblR0aS1ueUc0Mncxd3BlTDlDelJ3SnNIc1hwM3FGWnNkY1p4ckljTTRiMDF5Tw?oc=5",
+      "date": "2026-12-12T15:51:27+00:00",
+      "source": "商傳媒",
+      "cat": "企業應用"
+    },
+    {
+      "title": "艾默生電氣公司升級工業軟體 導入代理 AI 與低程式碼工具 - 商傳媒",
+      "url": "https://news.google.com/rss/articles/CBMikgNBVV95cUxOVzlQdHJZUmdLNm1pMkwtU1FfQ1h0MEllSWVZMGNnZjlyUVNCT1dKOGh1UmJUQ2JWdzROYk5zUXplY1hxcGxUVzhZUG9GTFpib1NlU2l6dm1FdmdXaWtEM1F1WmxnVzlzbVBQQVJQM08wN1NMQWxhZ25UXzA5WW13RUVHSXlfUE5zUWJQTzBuQlZITWRTQnUxS1hPQ195ZkkwRVA0cmROM2ZRUXdQS2ZxTUhJR3NQOGtBRE1ybjU2QlNpbFZQR09tNi1FbEFTa3huY3poN0U3RHlwRVpnRHlJLUowa2twTjM5dnlneUl0bHNDS0F1YUV4NmtVcXg2NnJCeFpwMzRQSnBJWWdsTUpSWU5Xdm9qUkRheUtYSWpVa0g4QlpiNThTLUs2b3EwMUN6emhVV0NzS2pxakNObG9lN1VJOE16UF9fWGllSDJiVk92ZVhvVXNDQVo3UU01cjVkXy1VSTRJZ0NuZ2E0Z2cwbGVDXzFSZG01Uk1zeGMwbUQ1MlgzUUU4VFluTHFFQTVFZHc?oc=5",
+      "date": "2026-12-12T15:25:23+00:00",
+      "source": "商傳媒",
+      "cat": "企業應用"
+    },
+    {
+      "title": "醫療 AI Agent 權限缺乏控管 逾六成機構難辨代理人操作 - 商傳媒",
+      "url": "https://news.google.com/rss/articles/CBMi5wJBVV95cUxOT1l3aVlIQ2tob3RQWE1zcVNKT1RVbHlNal9jYUNDSUNPMUo3SGplWmlKdWxWUE0xeGkyUS1hNXV3YmdoRnYyS19EOHhjb3ZOaTRBWVlNSjBUNlhIMFo3MF9tN1JEdUNHdjNscGJ5ZWFBVWdlU0pZcGNtM0xCaVRielYweGNnVVI1S0ltZ2dkS1NodElkYm91QldudURSTFNZU0hvdUhUT09TdDE4Z2lLODB4b2JMbzQ4R2hBcjJOM0ZkZHB4TUZZZHV5YmtTRGsyR0ZqVU5leXQ0Xzl1R1Rib29KdURnRDIwdWJhX05xMi1jRXZyT01obV8xc192NjlBU0JhVVJwX2pwQXhMLXF3MWdCM1hoVG9IcGluX2NVRjRJR1JHOHpiQTNRSDFqQjZIU3pwaWVLUm1pak13ZnFFUWhYMExyX3NYeWhSWjdkWEhNV3dqcXE2cUp0MGcyS05ZMzVBWjM2aw?oc=5",
+      "date": "2026-12-12T15:22:01+00:00",
+      "source": "商傳媒",
+      "cat": "Agent 與 MCP"
+    },
+    {
+      "title": "麥肯錫調查44%企業擴大導入AI 科技巨頭聚焦組織變革 - 商傳媒",
+      "url": "https://news.google.com/rss/articles/CBMi5AJBVV95cUxNbUVLR0VZTTYxNkdsdmNIU2gxa242NjFPR1JIUThqZkkwM0dRYUJYcmd6WTR6YU5DRlE2MS1BZm9Dc3c1VURhLVVqbWJBem1NZGQ3UlR3TkVQNUt2X0Z1Z1p2X2VEYTl3ajVtMUdsaGpBd1VJZV81b2hXVEJNVGFsVTc5MVpHaXVOa2NSSm15S3pUTG5uNEN3bERJMkw0ZWJOTC15ZG8td2VxMmcxdkVSVlJRUmQ2d2E4V19HRElzZUM5MWsteUlGdXBJTkw2YUo1dmlkUzU1TTJnMWhkMmpVZktnV3JDemhaS1pHdzF3RlBCRXdMZ1BvUEl5ZFFTM0hsU18wNy1DSHd3dmhuRVZ2eDRZdy02eUx6eGQ2TkJ1NFdDRWpteW56b2ROdUJ5QlVwTC1WeGk4ZXZybVU0ZVBHRFplUllMWENUcDY4X1dSYTdHWktra05sWnpBVTllVHZCSnkxaw?oc=5",
+      "date": "2026-12-12T14:45:39+00:00",
+      "source": "商傳媒",
+      "cat": "研究技術"
+    },
+    {
+      "title": "企業採購AI軟體轉向務實 逾七成決策者不再輕信廠商數據 - 商傳媒",
+      "url": "https://news.google.com/rss/articles/CBMiigNBVV95cUxPaXNNVWU2ZE1XWEdUM213V29VNUducTdaY01JY1I5Y3NqeXVvY3FjclJ2RW9peFFuc0J3NGhqaEpUSzZQZHl0U3hrM25rZDlDUDl4dURWYXFGMWpYMC1GUmlFeUFFQVVDd2NUYVZ3UV9yZkl6SFhLMzFoTkx3a0RyczRDQ2FfaEpWYTVSamdUeENOU29UaXBqd2NMbjZhWlFHZzA0dDRXeEFCZDNJWUZQUklBaGFuSFZWNFNjUDNHaktDR1l4TUlOTXZza0xWZWNBcHdpanhLV1VqUjBsOVoyMmxDZlRwLVBTeGlEZWFPTHpicUhzRjdtYXNPNHJkeHZ4di0yOVhiczFpb0tqVDBDajBiMndrUmdjazhRTDFVemtLVWRvX2ZMOUM2U210MGRnRXJySEVQVXNYbXM0NGVNdmtNZWR2dHVxcC1BdUs1SzBheEI3eVNleDhiT2xxbXk1bEZBcFJsVkw1N3ZuSzRZeUxvY1lLZUJxRU8ycWdmSlVIUzVJRm5Kd2xB?oc=5",
+      "date": "2026-12-12T13:58:40+00:00",
+      "source": "商傳媒",
+      "cat": "Agent 與 MCP"
+    },
+    {
+      "title": "全球半數中小企業導入AI代理 逾五成坦承面臨技術人才缺口 - 商傳媒",
+      "url": "https://news.google.com/rss/articles/CBMilgNBVV95cUxQVldpZkVtaWR0eVdBU19Kcjk1eGRmOUppLTZwUXVlNmhId0VOTTh0X0c5cUlwR0ZNZEk2SWFuUE5jLVAyOGRrUzNnamRENlNVYjBnc3NEajAtdjlDWXc0V0lHWlZxSV8tQmhpSUdMYTFEY25qOExFNVZqS3VPTmZ3ZzY3dG9CbkFpWHlPc0dsM21YQmNUT19RTHIyR0RiWDRoMlo3YzlDSnJzZ3AtREF3Y0txalRheFotY2k4OFVXUmpBZ0xveU9mTUk3NEZoVnEwMUJwMHZCdGdiYmllbzVoUm9aZDhTVE1HR0FBWFpQTk1yS1p1UGJSQm1HSWNmMkk0QTRUMHJLWnY5SzdGc2JPS2FhX2pUdy0yWnZLZ1NIUmlGYUNtWlBNMDNlRUkyRE5STFNxcW04d3poWEYwX3NFelpjRTg2QjR2TFkyajJiTGNvVWNkeGVrNDFPd2VUZkNITERCQ1IyUUtHYkxSbXFpZjU0aHN0Vk1qb1loSlUzbVlIU0pJVkJPNWEtNGJZSm9xUUZQMVFn?oc=5",
+      "date": "2026-12-12T13:53:03+00:00",
+      "source": "商傳媒",
+      "cat": "企業應用"
+    },
+    {
+      "title": "Databricks 搶攻金融市場 推五大專用 AI Agent - 商傳媒",
+      "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQdFNDMDBGODU2alBqTDNfRmhIdnA2TkFBOG9JVkFFZGlnRlpueTMwMzVtckVhckJYeGFzWThwc1BQR0tKLTRWMFRPVE5BdE1RM3VDOFBxNzFlMF85bmRkMDJkaFNkdHJMdWRFNWxWSHF1VE5IbGxhRVpEeUdaLWJtTDVsMS1lNElJUU53MFFOcmVKSUwtY1lDNUFvRUlGTERCWGJOUjdkQjVMTkpRZjhlT01leHRwRFlCTlRlQkF5YXFGNHJJc3BvZkFrUUVpWHhWMGxCbWFRUWp4bHVFRW92bGJiT1E2NjdZa2NESVdKNF9nczRIRE5OdWpjdWNzRVBfYjJlVmFlOXlJYjhnQ3c?oc=5",
+      "date": "2026-12-12T13:47:22+00:00",
+      "source": "商傳媒",
+      "cat": "Agent 與 MCP"
+    },
+    {
+      "title": "全球大型企業僅一成導入AI資安防禦 人才荒與外洩疑慮成阻礙 - 商傳媒",
+      "url": "https://news.google.com/rss/articles/CBMiogNBVV95cUxNN2trWVEyREN2OWpHTHdqY215VElWVGg0dmswMGJQck9OdEZmVXVkclFGaHg5eVpDSkRyMVhUVFFNVHlnOEpjNjk4c1JabUMzcDctZmNSNjRwVUJ2WFBDNG9KNVM3bXJtRF9LMGtQTUEzOWRXazJyMkJlMlY4cWI4dzBwNldHQjRiUHpaeHdSTXd0ZzZlR3Fsc2lQR1VVcGdNb1o0R0x0YmtEbWd6SENEbHEyaTJJZG5aLWRuaVBma00tbWpKbVNqRmtQcXBxZkRaY0taTUtVbDduSExJTnl3Q292eFBhbE1mNUgweEpQZ2VuOTFKeEd1XzJybjRoMWM2Q2dxWDNmeXJUWGUxTlQ0QUR6eEtiTnFOV1dqU1UyNUlmRF85UzV2c2hTRHJib0RPTk5MZ0VVbDE2bzBoR1VwaGE4ejhkWXAxOEJYUmRwclFvRXFzY2oxRjh5bkRwSHJfYWZyZ0NDWUYta1hkU1hjeS1QQU05bXhIZzNtWmltWlF3WkZPOFgwcENtOFNfcy1kX2VjYjJqMm4ycnUtUkhNM1hn?oc=5",
+      "date": "2026-12-12T12:19:26+00:00",
+      "source": "商傳媒",
+      "cat": "企業應用"
+    },
+    {
+      "title": "ChatGPT廣告年化收入達30億美元，商家試投後還會續投嗎 - 群益期貨",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQUXpjY2FJcmJZc1RNTmk5YU53SWxzNmdkYzVka21vRXdxdXg1Yl85djFWa3BCZnVYU3NDNlctLUlKVVRJckI3Z2RGbVpqRU1mY0p2Z0RYd3RWb2U2ck1uRDNZRWJnNDN2OVRONGtWdy0wOXpKRk1XS01jTnItaFZFVWZOQ2JOMkk5SldCQ25maw?oc=5",
+      "date": "2026-12-12T11:19:04+00:00",
+      "source": "群益期貨",
+      "cat": "工具更新"
+    },
+    {
+      "title": "墨芯人工智能：稀疏計算技術創新 提升AI算力競爭力 - - IT PRO Magazine",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5yeUI5akN1Ui1hVXJ4cE52dEM0QU9ZNFNST3VjUjlIOU1MRldjdnNRakUyMGh5d2k1Tl9qSWkwMXEySE82RjhOa0ZHS01OVGp3TTM1eGRR?oc=5",
+      "date": "2026-12-12T11:04:17+00:00",
+      "source": "- IT PRO Magazine",
+      "cat": "研究技術"
+    },
     {
       "title": "AI技術發展助長網攻風險 川普下令聯邦機關盤點資安漏洞 - Rti 中央廣播電臺",
       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9UVlpzaEo5OUEyRDc3QzRyZ1lFMTBRV3NGc2paQ21JaWVTNWlXUkxCWG54MW5Ka1pHQjdaLUszR2U1ak5IRF9DRkRudkJjeU4xbTh3UGtoTXA?oc=5",
       "date": "2026-12-12T09:21:52+00:00",
       "source": "Rti 中央廣播電臺",
+      "cat": "研究技術"
+    },
+    {
+      "title": "AI技術發展助長網攻風險 川普下令聯邦機關盤點資安漏洞 - UDN",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1CR2Q5aEZIeC1zY3ZWVEtUU2o1cXoxUHRydVJJeFJ0NzJ1aVFZYjNxVWJncnBOc01zQlNRNzFGOVl2TDczeWpwQzFOaXhUdUdH?oc=5",
+      "date": "2026-12-12T08:54:28+00:00",
+      "source": "UDN",
       "cat": "研究技術"
     },
     {
@@ -17,10 +115,31 @@
       "cat": "研究技術"
     },
     {
+      "title": "南臺科大57週年校慶：智慧教學與產業緊密接軌 - 勁報",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBQQ2owVWJiNDNZMjYwVjFLcmQtZENDd2o5c2JjeUh3TG9CenI3d2UzWTd3NVRNb0lkR3VBNnNCY3BpeTUxM1FRNjBXTHFDa0ZYckl6WTU1NEhHYUlfWmJRSw?oc=5",
+      "date": "2026-12-12T08:04:16+00:00",
+      "source": "勁報",
+      "cat": "研究技術"
+    },
+    {
+      "title": "【AI的永續選擇題04】當 AI 讓世界更有效率，我們會因此變得更永續嗎？ - TVBS GOOD",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE96VmxqR2ViaUZNWm5mcVJRY1dzSkVxMnNZZHQ1NnFfTjN1MTdoeW9nOWpEMDRlSzM2c0NwUkx2V19HbUxod0tGOFF2OWdyWWdoamtPNjFOVXk?oc=5",
+      "date": "2026-12-12T06:32:14+00:00",
+      "source": "TVBS GOOD",
+      "cat": "研究技術"
+    },
+    {
       "title": "Grafana Labs推兩款維運AI模型 開放權重支援地端部署 - Yahoo股市",
       "url": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxPZ3YxRmlrSmFwckRNLTRzN0pSQkFuc0lOeVJ1cHFRNmtYcVFPN09ER1EyTkNQNTZ0dEplYkpzX0ZQYzdRRXU1U2lBV0l5RVpPamVZUGRaUnhWVERLZ3U2QXZGeGZ1M2kzQmZQejNGOGVkaDZWZGxhMnVZRll3WWdvTFFqdVZtSm5xeGg4VjV1enlNZl9FUFp4YXBkOGZJeWVtVmtZWHJ0Q29zLXRhRXNpeTJBbHNLblNwa1JlVnpESXJ0cTBydEhFNmQyNUIwVS1IV2hzb3psLVpqOWxobjdLRnBWcnRnSjB6c1ppdmpadUJrY0FjQ3dNUHlER0dfT3dKbmk0SHo0eHFjcXBkX3BxYm03ODQyNFlDd3NmeGhJekt1NXlKanhPVk1HVHFuS0ZOTW9JcTVjMWQyUTA?oc=5",
       "date": "2026-12-12T04:17:38+00:00",
       "source": "Yahoo股市",
+      "cat": "模型發布"
+    },
+    {
+      "title": "Grafana Labs推兩款維運AI模型 開放權重支援地端部署 - 商傳媒",
+      "url": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxORXBvbTE5Qmw4eGFrZU12eFc0NHM3R2V6c1hpRmg1bGc2YnpPMnU3Wi1lS05zSzV4ZlA2Qy1qRmNYVFk4ai16a2I5UFUxbWVkZnE1bWdUNDhTeFdFaTh6dFpBSjc0bm9SOXBiS3lLeXlZTUNabG00Z1ZDZkVQX2d1YXVqWmRWcXdwTFk0VmhrSHZ2NERqM1EyU2tCUkhCSDhoeFV5ZVlMYktQNklYVkExMEt5b3FidWdySTFXcW15Y241U01CSjZMcWpGQ0ppbDYzWTNrYXR6a1d1TkhBYXlLME9wVksxbmNmUW00dXNUV0E4MFZDOXd6akgxSkJQelBXcEloNHVQRHl0SGdiUTY2dzZaeWdTcFg4bWNQdUMyVFdLQ0hVVjJRMkM1N3czU192VTNKZGtBN0VNRGY2dTBwdWdDWHJlLWth?oc=5",
+      "date": "2026-12-12T04:11:34+00:00",
+      "source": "商傳媒",
       "cat": "模型發布"
     },
     {
@@ -119,7 +238,7 @@
       "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE5lUUpVSVRjLWxoMWFYZXZZZnl3X0xOVTU1ajhlcVNCV1U5cjdheTVHRlJZMk5BbWFlVUdWdFRLXzBjUnlV?oc=5",
       "date": "2026-12-11T14:24:39+00:00",
       "source": "民生電子報",
-      "cat": "企業應用"
+      "cat": "Agent 與 MCP"
     },
     {
       "title": "英國上訴法院駁回蓋帝圖像指控 裁定AI模型權重非侵權複製品 - Yahoo股市",
@@ -150,6 +269,13 @@
       "cat": "研究技術"
     },
     {
+      "title": "IT代管業導入AI別急著取代人力 專家籲先減輕工程師文書負擔 - 商傳媒",
+      "url": "https://news.google.com/rss/articles/CBMimANBVV95cUxOMmxSS0ZTTHdyNkI4aHV0bXlaMFhTQjdyWGVkaVZDU0pVZnBMX1JwOWQ1akM0VVQ5TXp6RXNnU3pyd3pGWFNVbm1KSTN6Rm5GaFlWcW8wRnBsTFktY0NtX28tQnh3SkxXTTZDNnBFWjIzMVBGUWNxWENTaTI1am56bHpYX0lCVTlZOXg0dTkyZC1Bbm5nYkw2R0RmaXlPYm9CaExQbTY2MmRIOUZkLXp5QllucHpJNnlLQWpQT01pYnpISWt1X0JleHExbGo0U2V6dTFuRE9wa3BjalUzVVowb19xZUdGaFF4bmE1M2Rjc0d3anlsbmZyV1dqMElJOXdWemlBZWZnOWE1S2dRd2lwYU5PNmo1b3l6ZUlQVnRrU1ZJaW1tN1RnaUhaUGxfckdNWnNaR2I2TWUzSnZpSGNZakFRX2FVcHZZV2dlcGpFdnNoQ016ZU4zbjhWeGlnYlpjQ2g5a0lWc0pqMmlueE9hN2FSODQ3UTgyc0FYYmhQLWJGTGo1aGJSTDhVRVFEVkwxRUhpSTZvWVE?oc=5",
+      "date": "2026-12-11T12:05:16+00:00",
+      "source": "商傳媒",
+      "cat": "企業應用"
+    },
+    {
       "title": "企業導入生成式AI面臨資料外洩挑戰 機構警示過度授權風險 - 商傳媒",
       "url": "https://news.google.com/rss/articles/CBMilgNBVV95cUxQQW5fT2hZRGJsanBLRjFKZmRjR0RmelVHa0lRYlF1LW51SnpsdHA0VmpiaTUxN01JY29sOFk3ZVNDWm0zMnpES1FOSEtJRzIwVXRfbEU3dUtpWFVpb3NaQzl5UGRBLTdSUFowX0FLNFU3cnFIcDFiVUZkMndHX2l4ZWxGMXZwV3A0N2hncktBd1lTY1g5czcxYW9MalpZT3M3RW9SdVpTdThHZk04RUtxM2tYR3FuYzYyTFRYUndnb0ZaTjRsVm9Bcy1Td2lnNERRLWJZWVJtYzV5cU44Qnc1R1JGYmJDU0ttRzZkVmZ4aHVXWWRxSHo4bUpBZ21YRmJvTHZ5dVpnWXAzVFVpVHQ1OXg0UzY5LTZjSzRCXzB0QzBCRUpleWJPcWdvbUUyQS1Ranp3dHVQakdqUjdZMk5JS0Zvei1JVFQ1MHZZRzJWUnhMVGRtaS1ieEZWTnpxbVVjVFpyeXN1TU42VzNjSnFzaGhTcHNuRDUwQVlLY2FQREZ5ZXJUQm4taXBLaHp1bEF0ZzgwM0pB?oc=5",
       "date": "2026-12-11T12:01:57+00:00",
@@ -176,6 +302,13 @@
       "date": "2026-12-11T11:08:44+00:00",
       "source": "自由財經",
       "cat": "研究技術"
+    },
+    {
+      "title": "Muse登陸台灣香港：AI代理能做什麼？風險怎麼防？ - BBC",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9laXhxLW1vVlJqSlZ0RW55R1JhaXBqallVeUZobDZ2UmtiaDhFMml3eXB3YUdSWU9vVUNOMjRFZjJNUG5hcjVsN0pmbmp6ZDk0VkVWUDN4dWlYbHBDd3prdFRyVHlMc1nSAWxBVV95cUxNa1NiMnhMc1cxOHJHdHRmbl9xb2sydTVVN2owUjllUldsaW05bEhSQ1VWRkRpblZLei1NaGdpVjV4aXpxQlhyNHBaNkFCNFZtZkZFTmFQYTRQemk1Xy0xQ01tTGNSOE40WGtqbFY?oc=5",
+      "date": "2026-12-11T10:14:13+00:00",
+      "source": "BBC",
+      "cat": "Agent 與 MCP"
     },
     {
       "title": "Claude Duet 是什麼？和爆紅的 Meta Muse 差在哪？核心功能、使用前需知、價格方案一文看懂 - 天下雜誌",
@@ -290,6 +423,13 @@
       "cat": "研究技術"
     },
     {
+      "title": "Claude Duet、Muse台灣都能用了！還有Grok Bot和Dots，哪個AI代理適合你？ - 天下雜誌",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBhOU1SQkRibm1BSVdmUHQ3RnVNeXlneHRYNTJGVUh5bUgtN1BvUENhdmdrTDVaR1oxVm05TC1MZ3V4UHBGWEpkVFlNZUc3dw?oc=5",
+      "date": "2026-12-11T06:07:00+00:00",
+      "source": "天下雜誌",
+      "cat": "工具更新"
+    },
+    {
       "title": "惡意 AI Agent 突破沙盒限制 自主串接公共服務成資安新威脅 - 商傳媒",
       "url": "https://news.google.com/rss/articles/CBMihANBVV95cUxPZXdIRVJ2S0djLTc5VGZicUpjbW5pelFfNHlhTDB3YVJBdFNjdmd4N0gyS3BFNms1MU0zWXdSQnFVR3lPTzduV1pCNmtneTI5ZWdXUGRObVdvWG14a29taUxkdE1Yd2R2UVBrbVNUZWFwSmJFNWtUaXJxVXU5d013S1J5eWlUQnFISVk4SjF3ZmdjZ2RORVc5VzJqZmt3d1NrelctYngzMHhyTVRNUVVETTFNTVY0ME1KWHlPOVZaZmdnNnJnZFE2dTZ4a25Bb3doMEV1WEJCRTl6M2VkVmEwdUk0RkZ0NnhrMkJ2QnFIRlZFX1hEQlhPcTByV0JXYzBJTElOTjFkNUtmY3Z5S0d1cXBRSUxpcXE0eTlNa3EzZTlfU2luNkJ6S09lRUhtLXVvS2prNlFOeFBCczBwbzQ3XzZkSEFFRVBoaWtJQVQ1RlAzZTdOU2MybVU0NlFERHRHNERLZ3pUa1hsbnBoU1ZsVUxlbWM4NnBDV25PTV9FbDNidE5f?oc=5",
       "date": "2026-12-11T05:57:59+00:00",
@@ -330,6 +470,13 @@
       "date": "2026-12-11T04:54:06+00:00",
       "source": "iThome",
       "cat": "工具更新"
+    },
+    {
+      "title": "台塑攜手職安署導入AI科技 全面提升職場安全 - 三星傳媒",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBLdnVSakxGZzJWanZncEdTTXZZMDlxS1pEOWNQSUZIcU10N3pmMW41cjR0TnZWeE9Ja21VS1VxSDJUOURPY2ZKeTZPNUpsQ2ljLWhzQ19JTUFVLW9kNFNaZ2ln?oc=5",
+      "date": "2026-12-11T04:52:14+00:00",
+      "source": "三星傳媒",
+      "cat": "企業應用"
     },
     {
       "title": "Anthropic 示警自動化研發風險，批科技巨頭不懂 AI 本質 - TechNews 科技新報",
@@ -395,10 +542,24 @@
       "cat": "工具更新"
     },
     {
+      "title": "Muse、Claude Duet⋯AI助理愈來愈多，為何我反而更忙了？ - 數位時代",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB1ZjJuQlgyZnhtaWNyQ3ZPMEFPRHRXa3Q1QmtnMmh3c3VxMFRGQ19rMmt4U3lIcWFjYWRvZFRTNlVuYjZnVms2MkFZVzQzdklvbzU0R0stX0JpbHp5dzJDMlYwcXZmNEQ1UVFCQ0I2akhrSjJz?oc=5",
+      "date": "2026-12-11T02:44:00+00:00",
+      "source": "數位時代",
+      "cat": "工具更新"
+    },
+    {
       "title": "點名黃仁勳！Anthropic執行長示警：科技巨頭不懂AI本質 - 自由財經",
       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5SOXZKTlhQRVlybzZ4V2dBMzVETGlFMjJXSDVRUjZPN2hnSDBzUUdzTF9jLUpSRExaVzR0czQzWmQtZnhkVHBiOTdPT2JkSkVVLUl2dnJtY1dWX2tBZlVR0gFkQVVfeXFMTmZ6cF91bHl0RGZJWmUtUWVnell0aXlMVXNIeEJpMHJodEZjOEdINkxYZlZHaTBaQ3hQZ1J0WE5pa09hSlpUYllWWUQ0N1A0Nlc4cmFyam5CMENVTWw0d3RVM3RtUA?oc=5",
       "date": "2026-12-11T02:43:03+00:00",
       "source": "自由財經",
+      "cat": "研究技術"
+    },
+    {
+      "title": "亞大串聯全球AI科研能量打造智慧科技安全防線- 生活新聞 - PChome Online 新聞",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPZVo1WnVOTFZuZk9PbF9YU2ZZMXlyc3daQzZtZFRXM0o2WHV4TEhjTVdxd3hWZkdYZmNBMWJPREtxZE9jLWVMWVlWdVlYNWp1dVZ4TGsxMTVRRGdkSXUwYlJ0XzVTM2pjWVZIRWtJSFBzRmcxZC1hNXZVcFlLSU1BVl9MY2c?oc=5",
+      "date": "2026-12-11T02:42:49+00:00",
+      "source": "PChome Online 新聞",
       "cat": "研究技術"
     },
     {
@@ -449,6 +610,13 @@
       "date": "2026-12-11T00:53:17+00:00",
       "source": "iThome",
       "cat": "企業應用"
+    },
+    {
+      "title": "【即時新聞】拒絕單一AI模型壟斷！Palantir(PLTR)擴大開放合作，股價受大盤拖累回跌4% - CMoney投資網誌",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNU0lyR3RabE95YnpVQS1UUi1BQ3c3aGFiT1pvcEFSSlIyUnRJOHJPVndReDI4WUZhOVo0bVBGNmRxdWx2d24wRTVINzktbWp0V2UwUXVzSXlETzIzQ2ZHTDhXY3N4M3RDRWRyVF9GWmtkcWdlTTI5cE5iMkEzYmtuRkNXWmU3dkZiOXBSbUNoVzM?oc=5",
+      "date": "2026-12-11T00:43:51+00:00",
+      "source": "CMoney投資網誌",
+      "cat": "模型發布"
     },
     {
       "title": "義大利推AI橋梁計畫助中小企業導入人工智慧營運| 全球財經| 全球 - UDN",
@@ -542,11 +710,25 @@
       "cat": "研究技術"
     },
     {
+      "title": "產官學指點明路 人機協作 建立交易模式 - 經濟日報",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE0tT2cwMmVvYVFyRnExcGJOS191N0V4YXg4TTlXNlRTM09RR0VHMTNxN2NTMkVCSnBxR1dkckJBWmpZUzNMZUd2NnhDZHBJakVYSkkyREFqQ3YyNE02OVFDNGNNdXF2eC1qSU4xUnFIdm90bDBzNmVia1FmQW03QdIBYEFVX3lxTFB3bllKOHNrcjUwckd6YkhRZzBFeTdyS3B2dG9RSmcta29EbnhNQmRkT2thQ01YMU5nQmx2N21uMm95ZlljcEtMUzRVUVB4NEFCVS1weEpLN2JRbzVPdkRKTQ?oc=5",
+      "date": "2026-12-10T17:57:00+00:00",
+      "source": "經濟日報",
+      "cat": "研究技術"
+    },
+    {
       "title": "凱捷發布2027趨勢報告 企業AI邁向自主多Agent協作 - PChome Online 新聞",
       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNc0dDbzBqNWRqbjdGUk85Z0FEdTVEZ0FFRnNPU0RXQklQcVFUY2VKdUNsVVFDaERyejlmMTg2VnJhNHZxNUtZTTQ5dE44Z0ZDaGNkLUFRTTV4SEF0d09IT1FZVHJKRnVCWDFianlIVTVOa3FsUHJ5U0RNVFBWWXh4ajhpS1ZnY2lmVzA3TA?oc=5",
       "date": "2026-12-10T16:53:27+00:00",
       "source": "PChome Online 新聞",
       "cat": "企業應用"
+    },
+    {
+      "title": "（專訪）RoboStrategy：機器人AI模型恐商品化 整機與硬體鏈掌握話語權 - DIGITIMES",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOT1dHNld1NzZUelkxcVhBOUlDOThzaG43LUhIb1ZlQWQ5NGRYcmNfUi1XUU5wcHMwZ0ZRTUg1NmxhMUVNaklsQ0M0TThWdlpUaGpmZkdoQkxFZHRUZmMyQ2E2VGFKcmJSZzd1aHBJTEEtU2tpanVsY1daX0tSdlFWTU9ZSnVESzBYUTktRXpB?oc=5",
+      "date": "2026-12-10T16:45:48+00:00",
+      "source": "DIGITIMES",
+      "cat": "模型發布"
     },
     {
       "title": "企業導入法律AI莫只看流暢度 資料來源成合規關鍵 - 蕃新聞",
@@ -598,6 +780,13 @@
       "cat": "企業應用"
     },
     {
+      "title": "企業加速導入AI代理 十大模型監控工具成防護關鍵 - Yahoo股市",
+      "url": "https://news.google.com/rss/articles/CBMi2wJBVV95cUxQTEhtRGI2QkNGVWZjV0NkNkdvaWNmbUROb1lBQ0dvcHFUTUNobUh5UjZIY1l2dW5NbFdFWVhDTzFQRGN1VTcyUmhYWmxyNkVTSk52WDUxbW9vbDBQakNXbDI5WkFndHVFbm5fdWU0UjRxVVRsVUxabmdWeVpuTjgxekZhMl95Y3NfVEhIMk1RWHhMVHZCT2FSdjFoWFRTOVN2ZXJUTUEwbmNNLUlQeHNmMTg4X0FENFd5U2ZoNmtnLU5TeUlyOFd5bUdvb1BwVUg4ZUk1NnlDcHdBMVZGb3p3ZmlHZXVrdm40MTU3QzV6RHpERFkwWkpQdmRCX2hCX0xNVlpBQVk2QWZzRDZ5TTNvdWdYaW1QMTRsVTZWUzJLeWpnNkVOZHNXX015eThwajM2X3FKM0w2VHpIelZMeEFfaXJwcW56Vm83NFRfMEU2MEkxN0JEMlN5U1Nubw?oc=5",
+      "date": "2026-12-10T13:08:58+00:00",
+      "source": "Yahoo股市",
+      "cat": "模型發布"
+    },
+    {
       "title": "【即時新聞】輝達(NVDA)晶片限制發酵！美國AI模型領先優勢狂飆，中國廉價算力面臨大洗牌 - CMoney投資網誌",
       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxObUpsMV9wSUo1aHlFRkNfcXM3TEhwd3c2end3dVVudHZsYXZEMmlPcHhWRnhacV9aWE94b19Ka21MMWFvc1JWbExSWmd1bXp5N3NZUF9VaXVBMU14WjhVZFNzLWNDYUFQSFhSRTFueEJvMTdWYUNUQldTc1F0YkY3djgydU53SlBEc0xjNWpHZ3Y?oc=5",
       "date": "2026-12-10T12:33:06+00:00",
@@ -609,6 +798,13 @@
       "url": "https://news.google.com/rss/articles/CBMi8gJBVV95cUxNYUJJU0ZhdDR5VXBLeDFQeVF2NlV1UjQyVUZYTm5ZZkhMUTJSRWpEZzFmTHJiMUNCQ0JBMmpGTjdrbWZBcmhNeC1HN0RzRklGX3ZidEptRjYyT3l0WDZoMTdqZk8tYkFFQjNQcF9oeldjWkV1OXY2bWNWd2hRbEtQazFveWdRU04xazktYXI3UzNEZEhNMmQ0R0FUWG82bHRlTzhzRVNzdlFCSWpYWGtDb2ljbU1SMVpHc2E2UnB4cC00VVNCMHJicGRONXFIQVNIRmFDcnZnYWFyRFQ1dDVUVERZS1JmS3pWM2dQYXlOd0JmM2pIbzdqeVA0Z29qNnRKRmd3aHp0bW1FdkdBQjdBZUYwLTVvMUljVHFZSHY2OVJwZ294cGlKWWZRX0JRNWctQU43WmwxSG5NNXM2WlpHS2RBYTdIZmY4ZXBNZnBwc2hITmV4ZkYzMzRpcjVLSEZHQVN1eEJZMm1QRjl3YWxDRUdB?oc=5",
       "date": "2026-12-10T12:23:22+00:00",
       "source": "商傳媒",
+      "cat": "模型發布"
+    },
+    {
+      "title": "麻省理工推新型AI模型 辨識未知化合物準確率破九成 - Yahoo股市",
+      "url": "https://news.google.com/rss/articles/CBMi5wJBVV95cUxQTmtCdV9ScXFLaEdhczFzcnU0WGVZREVuYm5nX2lHTjVjRjZCVE9BMlA4LWZIZnptNGhtTklMa3dwZXZubnQ0U28wRnhuMl9BbkVielNzeTlHSFYyR3c3SnVZNUJ0MjRBbFBKbS1xWHdFdjQtR2x1QWt4amJkLWhKeHgxOGNpQWh0WGk0ZktOUHFSXzFkUEdGMXBSRDlXQ2RiRDhOTFQxajJ0dXFhaDVrdUh6TVVhRzIzbDBCTVRTWkRFVmc4Mnplb1E1dm41blpadU5yMXVMLXhFLWtHSG8yeFFpZy1mcHRJbVk3eEhmU2lqc0NrRFdsQ1V1WUU0ZjRVRkJQeUpWV3Z3SklCaWJIeUpjQXZnVk4tT0g5MjVJdVkzQWVpcnFEcG1pbXF3ZTYwSVpPcTRfREdGT2U4UEtGUE15NFF1WGJYWUlpd1JqWFBKdVppRy05NEpMR2MxcEJGUTZxUWZ5VQ?oc=5",
+      "date": "2026-12-10T12:23:22+00:00",
+      "source": "Yahoo股市",
       "cat": "模型發布"
     },
     {
@@ -624,6 +820,13 @@
       "date": "2026-12-10T11:58:53+00:00",
       "source": "民生電子報",
       "cat": "Agent 與 MCP"
+    },
+    {
+      "title": "城堡證券警告 AI 使用量暴增未能帶動支出成長 傑文斯悖論效應或在減弱 | 國際焦點 | 國際 - 經濟日報",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1mQWRaT3FyTExxaWhlcWIwTFVCSi1obHJjNm4zYWZybE94Mjd6LTlaMTlpUWhJbkFnUFh1VGlQLW1lY1VfUjMyUVk0Y1ZQOVhud2RrVjd4NlNiZw?oc=5",
+      "date": "2026-12-10T11:57:21+00:00",
+      "source": "經濟日報",
+      "cat": "研究技術"
     },
     {
       "title": "ChatGPT網頁版服務異常波及多項功能，OpenAI已修復但未公布故障原因 - iThome",
@@ -759,11 +962,25 @@
       "cat": "Agent 與 MCP"
     },
     {
+      "title": "英國金融科技獨角獸推共享 AI 助理 小型企業團隊可協同管帳 - 商傳媒",
+      "url": "https://news.google.com/rss/articles/CBMingNBVV95cUxPRFlkcTFVV2dNY0dOTHBEbWJXN0JBaHJ2WlIwaFZEc1JfeVdWX0RqZ3dBT3pjN3Y4UjcxNTBydHJWNmdQUXRUV1ZEOVVieXdqdWV0RGp5Y2tDNnBWUU41ZDZtRmlsZWJuUG1NSlN3SDVoM04tZWp5aG5rYWZROFNNazdtOUUyblhjLTd1RkZSUmwtemFZc3ViNXdKZmFodFVGUHplM1VwSU82QVJrek5xYWY1S0JES1FEUGFROWxQVWt1WDN0Z0trUzUxVUh5azNKTUdGVGgxaGh1Q3pYLWRhdC0zNWV0R1BidzVmUTZzUERDQ0ZaTXVrMlBtSWh6RVdxXzUxMHQzcy1DSVZyNmRVd3l1UU1XVUxlTEo3Q3BmcDQwTHI5VW91UXJfMzU4WFRLakRzZU9mQnM2czF3bFBJTjNvLTJQMUFtam5Wek5LZDRZYy1uVVpaVExjTUpKN2dvcWdTSzJ5Y1MzOTFjZ2l1cmUtSjI3S2Y5S2FMcUU3RnFpWHFhMWlQZ1M5Z2xja2U0LTBIWVBWaEkzRjdVeVE?oc=5",
+      "date": "2026-12-09T16:50:33+00:00",
+      "source": "商傳媒",
+      "cat": "企業應用"
+    },
+    {
       "title": "員工用AI省了時間，公司獲利卻沒跟上？商周邀「AI創新百強」得主拆解5道難關 - 網管人",
       "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5IWVFaSm5wTzd1VjFCc21ZRFVlRFQ4ZFNTeU1tMGllUjBldW03U0FweWc5WElmdU9WOUZzVWFQc2Zhd2l4bnZ4Vw?oc=5",
       "date": "2026-12-09T16:35:32+00:00",
       "source": "網管人",
       "cat": "企業應用"
+    },
+    {
+      "title": "企業電話湧入語音機器人 AI模型辨識率達99% - 商傳媒",
+      "url": "https://news.google.com/rss/articles/CBMivAJBVV95cUxNVlJsNHBnaUdzb3MzcWY0aDl5eS15cWdnSkRfX0dFR2xUeUlPVC1aNmpta0MtZ1RrS081R1p0WDJNek1ybHloS1BpMENtWlBISEdGdUxNNmxjTU1Vb2g4TG9HMXU3WDJqVzdjVUc2OU80R2tNWUxlblJUSDFzd3ItaVhPM09PWkV2Z0tFYWo3aW9vVnI4bTJiQ2ZHcDFsY29kS3lOYzdBNHNvMmpJVE91WDctbUVwSHNhZ0ZBRGxKMl9KcHlSZ0h1dGJrYnp5WXVybWp5UFVHbDZpSHlaZklZVlgwSmVzeDByZ0NzOUZ0eVh4dW1pSHItckZTS21IaHdXNWdvWkZuUDFpakdRMnZLUDVidU53X0xZbnFHd1A0ZGVFZkp1OVlGaFBOdXV3azlPOG00c1JGQWpDTzBi?oc=5",
+      "date": "2026-12-09T16:18:01+00:00",
+      "source": "商傳媒",
+      "cat": "Agent 與 MCP"
     },
     {
       "title": "中小企業搶導入 AI 擴充戰力 逾半數苦於內部缺乏技術人才 - 理財周刊",
@@ -801,11 +1018,32 @@
       "cat": "企業應用"
     },
     {
+      "title": "中小企業搶導入 AI 擴充戰力 逾半數苦於內部缺乏技術人才 - 商傳媒",
+      "url": "https://news.google.com/rss/articles/CBMikgNBVV95cUxOQUI3b2RNbHl6WE5qWHZENndZdjFHNjdGaDg3UjhlN0w1dE9pcmVUYTJtWWNQU0RNYVA5NHkwU2VjWDRYdjhWQmI5TGlhNzFWQnV6MHhxNDJJbkFPQlVNa0xTY19qNHJGenloa2lPZXM3X3RtTktDYUJITEVVcEQ4N2k2TGhHXzVFOGhYbEtEQVY2VUtQaW9pWkdmLTlpS0I0SEVFVFFVa2pCejRUYUtLUUxXb2I2UVBQS3FfUXJxXzA0WXhobk9aTmw4YjNGTEZkOTNfSEo1S3VsYlloeDVNUk0zaTF5VEVIWWhhU0tpcmFEb21NY0lpM0RaOU9oWlpKYnBGelpOQTNueUt2ckhsZ0FfMFA5T2FrRDRmVDFVN2oxMnBQbTNaNExtMnNlLUhaWjJwR3pJalpIMWlOTVNwWnhGMWJ2RVNEbzktNGtMMWlNaVhuSFNFQmdaTDlaQ1o1YXVaMWJRZ1I3VWRfRnk1T05qY2NwMjFVRGlZNW1ndzBXOXFqQTd3ZVVDUFJfSUtBcnc?oc=5",
+      "date": "2026-12-09T15:18:43+00:00",
+      "source": "商傳媒",
+      "cat": "企業應用"
+    },
+    {
       "title": "Token僅占支出四分之一 企業AI任務實際營運成本浮出水面 - LIFE 生活網",
       "url": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxPd2hrSHA0N2pmejMxSWRIS252Qm9DR3dqUHhfb1VxVnJQS2VzZlZmMlMwbXk3Vnl1WERHcTYyaTcwMV9mWkZncktvLTVQNGpmTzJPSjdxbGNMXzJjTlVGVEduWjFNek1PeVpPMjgyNEZjTnBhLUl5YVpYZWNjYngwS0xQTjhmbkMxblB5MEdmRVBIZllacWh6Wk5EZEU5eGhFNkRuQ1pydUJLLXJza2tGbUw1Y3hhb3p6UmVQQ0xIMGNJWGR6dnlkc0tITmNZSFJRNFpxT3lzMFNNeGxCWWtaUktZLWNZN1lUOGg1QmtxT01kQ2JBc0pGU3dBZkpIcnRFWUNjSWhjUzhCT2JoQThkRGN1Q04wX3A0ekdqNXNmWWRkSWdiNVg2WUxoSXBQRnpHVTVjWmdPT0kxcVVLUkhBczViOW14Unl2SjFqY0hobTV5N3JGOEQ5YXdB?oc=5",
       "date": "2026-12-09T14:56:37+00:00",
       "source": "LIFE 生活網",
       "cat": "企業應用"
+    },
+    {
+      "title": "遠傳深化企業AI布局 旗下博弘雲端啟動Next AI戰略 - Zeek玩家誌",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5vUVByamVZRXd0RGRwSWVWZE5ETDV5b3VpV1VPcVhKQXNjaFYtZFo1STdGVmx1NVNJUWFNcWFSb05HdEQwcHVXS3lNR3hJeURoNkE?oc=5",
+      "date": "2026-12-09T13:59:20+00:00",
+      "source": "Zeek玩家誌",
+      "cat": "企業應用"
+    },
+    {
+      "title": "AI 模型變小又降價，輝達和美光的生意就會變差嗎？-下午先生 - CMoney投資網誌",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1xOTZ4bzd6VnJ5ZTRiZDFXejFsMnFHOTFCdTNrNFUwOFVmVlE0NExXRXZFZ0ZhWUNsVDhtZFlvSFd1Q1dhMGtkY1hDTGVudWhKc3VaeU9Lb1ZzODZpZlltM3g2bGs4bWdOdk5sS2ZnOHl0NTRfZTUtQnFIOA?oc=5",
+      "date": "2026-12-09T10:32:54+00:00",
+      "source": "CMoney投資網誌",
+      "cat": "模型發布"
     },
     {
       "title": "推出 Nano Banana 3 與全面升級的 Gemini 圖片創作體驗 - blog.google",
@@ -848,6 +1086,27 @@
       "date": "2026-12-09T08:31:58+00:00",
       "source": "商傳媒",
       "cat": "企業應用"
+    },
+    {
+      "title": "Gemini Notebook筆記能變漫畫了！搭載Nano Banana 3，可自選畫風、語言與篇幅 - 數位時代",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNbmtlNXIzUERuTC1BYTloLUVyTmlKdVdfMzZpZzNDZDNwNTY5X1ZMTHN3d2ttZHpxY25CTEFBNTlGTkNSWDZZNWVCN0dUY2tfTGo3VjVPczNMcXQ1elY2ZG8tQkVXTHpOQmd6SXFjTUxEdnFtaS1vV2MyWGNGRS1UXw?oc=5",
+      "date": "2026-12-09T08:30:00+00:00",
+      "source": "數位時代",
+      "cat": "工具更新"
+    },
+    {
+      "title": "選 AI 模型，最貴的就最好嗎？談「夠用就好」 - eyeseenews.com",
+      "url": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxQOTdFTmYzZ1I2ZVJLcEZGZ21hWXlhTVJDWkF0MW9vUElRdGg0dnBTNmxreU9OaXZtcEZNdTRDZXVKTzdvekJEUDZIcU52SHlvdzg0bWl4YnZHd05nVktFcW5PX1JnZzZFVVdnSjBHOVlFcVJGUzROYWJJcUY3cElHOGt6N1FPbkhycC1FQi0xbkpWa2YyUjBtVFE4TFhvZEowZDJjNG4tdnlyUG1pNW5GNW01X0tiZ1IxdVpvMUxKWjZWYlkzeXo0NzJzb1dDdEZoOEVleW9tSk1UWG1weTNLcU01Q291STkzZy1zeDA0WGFIRzRHSFVadWRyYzNqeTN6YWx3aXRZWjVUQmpTWkc1ekNKSTdjdm1mVmpNOGZ4a3lPZ250VnJNNExscjhtUG9FMExMTlhhaGkwemp1bEQtU09Dc2JhX294?oc=5",
+      "date": "2026-12-09T08:00:00+00:00",
+      "source": "eyeseenews.com",
+      "cat": "模型發布"
+    },
+    {
+      "title": "OpenAI 與 Moonshot 合作推出更早介入的措施，協助預防暴力相關傷害 - OpenAI",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5QTFBFTWlOajlPNUlWNFNZel92OG1zMy1pdmg1TTBHd0dPR3lUcU9CbU5XdFlzRVZ1ZXg0S3BOaFBLUDVwTWRTU0Q3aVA1SXVrTjFxT005WkFOTk5hWUtOY0pKN0E0ckoyVVRSTE5SeTg2Q1hkTVE?oc=5",
+      "date": "2026-12-09T08:00:00+00:00",
+      "source": "OpenAI",
+      "cat": "工具更新"
     },
     {
       "title": "Salesforce World Tour:Essentials Taipei 2026圓滿落幕！ 從Agentic AI落地到精準變現ROI，跨產業直擊企業轉型下一步 - 網路資訊雜誌",
@@ -955,6 +1214,13 @@
       "cat": "研究技術"
     },
     {
+      "title": "微軟 Copilot Fusion 完勝 Claude、Gemini！勇奪 AI 寫程式最強霸主，成本還大省 67% - T客邦",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOX0NwN3JQajJERTc3a0cxTk8xdlFfaVlDLTdNVmdKZm1MTVJuZnBxSDhNQk9aeGxsTndhb3FubGFZczY4U2IyR2xITTlyTnZOQXlVV21OTnJVbEx4UlE2M2p0QzVpcjJ5QkwxZHAwWjh3R3hBNFNYcGFGQzBELVVJNEgwSFliWnI3WVdNZVVmTm40NmM?oc=5",
+      "date": "2026-12-08T23:30:00+00:00",
+      "source": "T客邦",
+      "cat": "工具更新"
+    },
+    {
       "title": "微軟自研AI模型落後OpenAI 高層坦言「策略性落後」節省成本 - 理財周刊",
       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5HMFdLSTNMSkN3dzdWNXJjeU5UakRpY1JfRENjVWpQeDc5MkM0WEV3NEt5ZjdOakF0cldoWDMxa1h0R0xucmtYMmZITmxfNkUtVUJndnRwcnRjYUNkQ205OFlnZWpqMnZmQXA1dDBDcw?oc=5",
       "date": "2026-12-08T23:15:00+00:00",
@@ -1004,6 +1270,20 @@
       "cat": "企業應用"
     },
     {
+      "title": "遠傳Copilot授權將從100席擴至3000席！井琪揭AI落地三大關鍵：用得好、看得見、管得住 - 財訊",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFA4RW5Cbl8wbW5ibnJabjdMd2ljSTNZSnlZaXZfc1pZUDlscmFNdHNKQ0ZvcUdVN3NCb3NHLXhxRXM5ZkNvMlprenJpQ3dwOU1xQ3gzTXh6M1dvZy1hWnZIRnVnWF9wbE1aOXNlaERwckplX2NIU19jUk1wNA?oc=5",
+      "date": "2026-12-08T09:40:50+00:00",
+      "source": "財訊",
+      "cat": "企業應用"
+    },
+    {
+      "title": "博弘雲端啟動Next AI 戰略，破解企業AI 成本與資安難題- Nextlink 博弘雲端科技 - Nextlink 博弘雲端科技",
+      "url": "https://news.google.com/rss/articles/CBMiygJBVV95cUxPS1B6UEdxVktqT2ROamxEaDZ6LTQtTzQ4eTY0bWtWLU50UWs3WTIzcURmakdqVkFTVEVCM0VWZUg5ZElrWUhLdkxZei1WdE9zQ0VRR1V0a1BLa0tkRWdZVGNHcnBhMTJsQjYwQXB4cWx5dFRxZDIxUVBxRjlKQnZkOU1kSS1UcHBOa1VtZ19MNkdLemhkWERuclBrM3c1X0NfRlZORGpCVFVZVlpRV1QxQU95UmRfNUJBc3hwdnIwMjJZTlQ3b0tiNy1SMGVJVUk1MGVSazBITTlmVEJXVWllRVhTUWdKc0NiY3Z3Y0ZQLTVaY1NKVUw4LTNxaDF1VzVFU2dMSkRPb2hTZ1pxZlVzV1RPME1nQ2k3LTd1SXVNdGRYYXNCVlpIMWhJQjBiOXYzRzROX1NOS25PSVBxcE00cWxBcUFISjk5d1E?oc=5",
+      "date": "2026-12-08T09:21:15+00:00",
+      "source": "Nextlink 博弘雲端科技",
+      "cat": "企業應用"
+    },
+    {
       "title": "元智資工王允彥跨域研發展實力 AI晶片設計勇奪全國雙獎 - 中央社 CNA",
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5aQ1p3TEJIbDVmN0hfbnVBMExwYklaNmR2SjR3elBVRUJiODdpTHdFdkNaOG05VURFdTJzR0t4MlZWVVdRdkhwa1RxUm14NDdNX3huQWR3?oc=5",
       "date": "2026-12-08T08:35:12+00:00",
@@ -1022,6 +1302,13 @@
       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxORXFVU0NlbUZnQjdidVNtWUFNZldyQTc4ZnlIOFN6bThEV1JoN0JySmhRWWNFVHNTcmJXajNsWEZhN2xMekFPOGNMQTNNdHk0ajhyUEZNRzlVdldnV1NrZnd6RE5UR0VZdzItWjhWYTYtUnJRZHg2LXEyS1FIekJiSkFwT1BTUmZyLWdlSQ?oc=5",
       "date": "2026-12-08T04:50:37+00:00",
       "source": "PChome Online 新聞",
+      "cat": "Agent 與 MCP"
+    },
+    {
+      "title": "Google 強化容器資安 AI Agent 治理正式延伸至 GKE 叢集 - 蕃新聞",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1EUWNidEFXOXZ0Z0Q0QUwyNE9meUE1aFdNNjFOS0lZbURQQ1lWcEJLQl9waHpqUk83UG5tSlBQYUxKdVZaaFdnck5mSDZ4RFd3bHc?oc=5",
+      "date": "2026-12-08T04:50:37+00:00",
+      "source": "蕃新聞",
       "cat": "Agent 與 MCP"
     },
     {
@@ -1085,6 +1372,13 @@
       "url": "https://news.google.com/rss/articles/CBMilgNBVV95cUxPR19uMEJleEF3OWk1N3B5ZHBBdDUwRWtfNDdkU3U4emtRd0p1Z21PY1hpc2JTOERKVDF0OTNVWkpiaEVrYUMwSDhzWXFJOVJtTms1QzFqamo1OVZNd1RLYm4wM2lwRW5ZaFV2RmpDNEZqT1liSkZqQUNreHlkc1FoUVpJbWdxbjVGVW1nenNOVHRzSHpjZzFOY0FEbE9mdWJRcGNLSDVyXzFvX0VycEt6emFoTVdGd2hRVFFYYTdONkhqSDF1bE9KVDVhVndrZjVVSUFNZXl1U0h6TXp0bFlGU1ZCc1E5bGtsTHMyS3huYXBJaVVlc0hvZE1HTXFOdU5NQUM4V1lXZFZrQjZBOTNXNlBWdWhJSEFINW5WaDdMMnlRcjFvbUlScFdQTXZNSGVKVHc2ZHZ4bzQ3Rkw4SmRTclZOMDQ4VzJ2dFg0c1UyZVpIN0lWVVdhNVpjMXBFODNyaHNaQmt3X3VsR2plbXhkTDYwN1RscXY2Z1ZCRGM3QXFLY2ZFWVhiZ21rb3A1QVowUGh2U3h3?oc=5",
       "date": "2026-12-07T09:27:12+00:00",
       "source": "商傳媒",
+      "cat": "Agent 與 MCP"
+    },
+    {
+      "title": "美軍歐洲司令部部署逾千個AI代理 加速參謀作業與作戰決策 - 蕃新聞",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9NN2pHeGctQjNIUW9HaVgzQWlVc2xrTGd2Yk4yMlZJQ0N0cTBSWmY0dHdlYlY2a1MtZGxqbnZuNEdINk93NTB3SDB3ekNDWThKUWc?oc=5",
+      "date": "2026-12-07T09:27:12+00:00",
+      "source": "蕃新聞",
       "cat": "Agent 與 MCP"
     },
     {
