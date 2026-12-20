@@ -1,7 +1,14 @@
 {
-  "updated": "2026-12-20T12:25:25.997136+00:00",
+  "updated": "2026-12-20T17:44:08.836960+00:00",
   "errors": [],
   "items": [
+    {
+      "title": "Anthropic封鎖AI研發激怒矽谷大佬！楊立昆帶頭喊告別Claude、馬斯克也發聲 - 鉅亨網",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9Xekx2cjQxTUtUeFZWcHZ2dmJxM2M4ekhKM3o5c29IaXpiUTRZbHpoT1BEbS1VRlRuSmJPclFYTEdmam5aMTFDSzMtX0pmcVE?oc=5",
+      "date": "2026-12-20T10:10:03+00:00",
+      "source": "鉅亨網",
+      "cat": "工具更新"
+    },
     {
       "title": "字節跳動推Seedance 2.6！即夢AI影片模型升級、重建圓明園令人驚艷 - 鉅亨網",
       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1nYnJPcFBVUWtwTTlRdjQxQUoyUEJWYmNXT2NadlhOMk9PdVN1LWh6UkdNalVwckRZSjBBZ1J3UjNkTkxYOG9QZmZmdUJSckk?oc=5",
@@ -22,6 +29,13 @@
       "date": "2026-12-20T03:43:00+00:00",
       "source": "工商時報",
       "cat": "模型發布"
+    },
+    {
+      "title": "Google工程師辭職示警！憂人類來不及察覺AI失控：必須放慢開發速度 | 國際 | CTWANT - CTWANT",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5WVTNuRHlqS2NiYy1Cc0pKTVhBZFQ5R0Zldno4bXlQV19xRGhkWHNGNlhmUzIyMTFoR1VIRndNald4dlFYcHhrRmhqYmdycEHSAVRBVV95cUxNUlNyazFLaGlBYlVRQzV6NmpOUklaNXROWHhUWjNMT29UZng5Yk13RzRwT1VfVktwdGdwaHVLUFNIU1ZXVnhzbTlxcmE5Yk5DRXRxbEI?oc=5",
+      "date": "2026-12-20T03:41:54+00:00",
+      "source": "CTWANT",
+      "cat": "研究技術"
     },
     {
       "title": "Google推新模型Gemini Helium！Token用量減逾40%、AI程式設計速度翻倍 - 鉅亨網",
@@ -283,13 +297,6 @@
       "cat": "工具更新"
     },
     {
-      "title": "總統宣布推出「臺灣智慧國家行動方案」 厚植算力與研發基礎 讓臺灣成為全球創新應用的重要樞紐 - 中華民國總統府",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBMM19PcXVsbTIzMmpUMUFhblFXUDNHRXA4akhNRXJJRUtrMF8tNzFCNTRpeVVXeG41NkZfWVN4YTR3OWhmaFBNaEVZWTNjWElY?oc=5",
-      "date": "2026-12-18T22:05:44+00:00",
-      "source": "中華民國總統府",
-      "cat": "研究技術"
-    },
-    {
       "title": "Google 推出新模型 Gemini Helium！預設思考追平 Hydrogen 最高分，並成為新 Gemini agent 預設模型 - 動區動趨",
       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9NdlowV0NpWnB2aVprUTRhLVVLdXF5ZmJjbElTVktCSUNDaE9xOEZ4YmxZZ3JQcjF1c2JPLUdraWswbkxYdUtUMXdGc29TR1hRR2NXWXpSVHVrZmxGQk1wRGZ3Ukd6d0FlZlFkUy1remQ0TFhaMlRFZg?oc=5",
       "date": "2026-12-18T17:46:29+00:00",
@@ -388,6 +395,13 @@
       "cat": "Agent 與 MCP"
     },
     {
+      "title": "總統宣布推出「臺灣智慧國家行動方案」 厚植算力與研發基礎 讓臺灣成為全球創新應用的重要樞紐 - 中華民國總統府",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBMM19PcXVsbTIzMmpUMUFhblFXUDNHRXA4akhNRXJJRUtrMF8tNzFCNTRpeVVXeG41NkZfWVN4YTR3OWhmaFBNaEVZWTNjWElY?oc=5",
+      "date": "2026-12-18T11:10:14+00:00",
+      "source": "中華民國總統府",
+      "cat": "研究技術"
+    },
+    {
       "title": "Box深度結盟Anthropic AI Agent可直讀修改企業文件 - 蕃新聞",
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0wb2NobEd1QjNiYkZWV002NmY4Nm9HRGFDN0tCeDdVMlZFWmlibDdRVjM2aXo3ZFpnQ2g5NE4yTTNjOFZQT0RQM2pxY0RwN1Q3LVE?oc=5",
       "date": "2026-12-18T10:52:19+00:00",
@@ -395,7 +409,7 @@
       "cat": "Agent 與 MCP"
     },
     {
-      "title": "Box深度結盟Anthropic AI Agent可直讀修改企業文件 - PChome Online 新聞",
+      "title": "Box深度結盟Anthropic AI Agent可直讀修改企業文件- 科技新聞 - PChome Online 新聞",
       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNWlkwdjVpLS1iUkRjMzBlUDhkZ05McEhfeC1RR0Z6ckIwQ0x4cjhFMEYxdUdmWXBlUTQzWnhUN0J5TkljaFJPSkNkaTk1cVhvcVhTVXFBbExTWVNwamVZZFR6SDhKRE13UjFjQlc0ZGpmZ1N2VDJwX3dzblFaNzlReDhOUkhSWXdjc3NtOA?oc=5",
       "date": "2026-12-18T10:52:19+00:00",
       "source": "PChome Online 新聞",
@@ -465,7 +479,7 @@
       "cat": "企業應用"
     },
     {
-      "title": "Claude Duet是什麼？與Meta Muse差在哪？功能、費用與使用教學 - 商業周刊",
+      "title": "Claude Duet是什麼？與Meta Muse差在哪？功能、費用與使用教學－商周頭條｜商周 - 商業周刊",
       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE0zUk5BSml1LWVFQkNuODVob3hER1VCcUw5aHY0WGlYbDI4MUFndDcyWERMclVBRlZYdjlmWkNFa2FjTnIxN2VmRngyaEc5RlVhTGVoTHRsWGZBT3RRSlRxWWROSzVvZw?oc=5",
       "date": "2026-12-18T05:54:57+00:00",
       "source": "商業周刊",
@@ -764,6 +778,13 @@
       "date": "2026-12-17T07:44:24+00:00",
       "source": "商傳媒 - SUN MEDIA",
       "cat": "模型發布"
+    },
+    {
+      "title": "如何把BI 資產化為「營運記憶」？帆軟攜手台灣晶技與康那香，拆解企業AI 的經營地圖與治理邊界 - TechOrange 科技報橘",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1PNGZ6YWNmdXR0V2xNcEVlR05Jb1g4QnZONkgwTnI2NVh1QmpQYjVSS1hfU0xuSEVOd3Y2R1ZndXBWdDN0bm82VmRqZEREblY2Rl9KdmYzTzh5RjloS0F0eVhB?oc=5",
+      "date": "2026-12-17T07:42:16+00:00",
+      "source": "TechOrange 科技報橘",
+      "cat": "企業應用"
     },
     {
       "title": "日本貨車司機估缺工36% 具身人工智慧成物流破局關鍵 - LIFE 生活網",
@@ -1065,6 +1086,13 @@
       "date": "2026-12-16T19:59:22+00:00",
       "source": "商傳媒 - SUN MEDIA",
       "cat": "模型發布"
+    },
+    {
+      "title": "美國數十州推進前沿AI立法 運算門檻下調十倍納管嚴格 - 商傳媒 - SUN MEDIA",
+      "url": "https://news.google.com/rss/articles/CBMi_gJBVV95cUxNd0JLUkxNclZTdVNQUW9LSHJseDhEd0ZENVdTTXd4bldtYkFhanVBZ0xHOXEwS2RtWjBJcDR3VkkyM1I3WVdGNnFyaUs2ZHRJQ1YwaHdtcDRIN244YzR4N3FzZjVXeTNtY2lhMzYyaDRVeEk1ajBFRG4yREMzeHFBNzBRbUgtbTdicTNabTdOa3cybnRLaDNhMWwyUkVMUEJyUkNET1JRUGtaUWNERk1Db2JNczJ5c25mQk5uVjM0S0J4VEFPNFJTbkN2QVRqMkExT2d1M1RpYzdGWXhTNFktM0puZXBLYkN0VVNOVktIcTk0YWJVRm1WTno0WGRmWi1HMEtNTFg1bVNQNUhCWHktQzFwLW9RYm1ONW9ib1Y5WWZXQmtpX0JWcVJOLWFXV3lmajRkT0QzdkRnNzY4ZWFGMlFZenJGYzVONXJLTUpHa0NDWVFUTHk4UVRKeVU0ZDNaZU9td3lwMVJzU1RlaThaWklSS2tNWVUybU1jZVVB?oc=5",
+      "date": "2026-12-16T18:51:48+00:00",
+      "source": "商傳媒 - SUN MEDIA",
+      "cat": "研究技術"
     },
     {
       "title": "日本為什麼要自己訓練 AI 模型？ - eyeseenews.com",
@@ -1536,7 +1564,7 @@
       "cat": "企業應用"
     },
     {
-      "title": "公司能因導入AI裁員嗎？勞動部公布AI指引，揭5大保障原則－聯合新聞網 - 商業周刊",
+      "title": "公司能因導入AI裁員嗎？勞動部公布AI指引，揭5大保障原則－聯合新聞網｜商周 - 商業周刊",
       "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9GYk50bEZHdzJJX0ZSdkpzcDdhSjNERjJBa21ZZ1gyd2c3cnU1SUtXNGt3YmQyMkg2ZmltZWhKSnRPWWVOb3UwOGE1SFdWSkI1ZUU5V09MdGl4d0ZrYm1kNjN3?oc=5",
       "date": "2026-12-16T01:41:25+00:00",
       "source": "商業周刊",
@@ -2229,6 +2257,13 @@
       "cat": "工具更新"
     },
     {
+      "title": "認識 Skydive - OpenAI",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA0dkRGVlA2dXIzRkFkREdIaDRyMk5fd3hDc28yeWxuZHRTRlJMQ2wwenROc1dBX3REV2RCOHZ3RGJnNEN0Umo0TjhlZy1TRk93U18yd0hiWGFnZw?oc=5",
+      "date": "2026-12-14T16:47:37+00:00",
+      "source": "OpenAI",
+      "cat": "工具更新"
+    },
+    {
       "title": "資策會數位轉型研究院─FIND中心 - FIND 趨勢",
       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQc053Q0NYS1lFNHdSMVk3S2h4SzEtYWo3SFA5U1VINGdDbk03RzI1YWlocW9uQnZjX1h1VEg4VHZlbFZrNU1YdnpkMFFibzFTY0ZtUlhoaTMzR3E1d2lUam1wQk9oWXNoaFZtaHdoNmFfTk1VYlpwYUEzX1BoYjBPMA?oc=5",
       "date": "2026-12-14T16:33:42+00:00",
@@ -2416,13 +2451,6 @@
       "date": "2026-12-14T08:19:51+00:00",
       "source": "公視新聞",
       "cat": "模型發布"
-    },
-    {
-      "title": "認識 Skydive - OpenAI",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA0dkRGVlA2dXIzRkFkREdIaDRyMk5fd3hDc28yeWxuZHRTRlJMQ2wwenROc1dBX3REV2RCOHZ3RGJnNEN0Umo0TjhlZy1TRk93U18yd0hiWGFnZw?oc=5",
-      "date": "2026-12-14T08:00:00+00:00",
-      "source": "OpenAI",
-      "cat": "工具更新"
     },
     {
       "title": "必須領先中國！Anthropic執行長警告 AI落入獨裁者恐現「這場面」 - 自由財經",
@@ -3473,34 +3501,6 @@
       "date": "2026-12-11T08:20:00+00:00",
       "source": "數位時代",
       "cat": "Agent 與 MCP"
-    },
-    {
-      "title": "台化、南亞攜手富邦斥資300億 合推AIDC建置估吸引上千億算力投資 - TradingView",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE80X25Fb2x0YVR6TDZMVTFyT0hMUFJsOTM4dkdvUmt6MklHNm1CY09TZVBxS1l3WnBxZFNOT01MbGtOOEdtd1pvRFFSZHZYSzJvQThheG1hdUo4SDYzM3I3Q1JDTUg?oc=5",
-      "date": "2026-12-11T08:09:43+00:00",
-      "source": "TradingView",
-      "cat": "研究技術"
-    },
-    {
-      "title": "麥迪遜數據以成熟度模型，助企業規劃 AI 路徑 - CIO Taiwan",
-      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE5IWlA4TWlOVG94LUFDcXB1LXAxZzVXUWdRMTl5NWFMa3JKODRBOXJWZUppSkhvZ3hfVkpCc2NJZTNJVVVF?oc=5",
-      "date": "2026-12-11T08:00:00+00:00",
-      "source": "CIO Taiwan",
-      "cat": "模型發布"
-    },
-    {
-      "title": "中國 AI 模型全數掉出前十：美國包辦榜單，Kimi 夏天還排第三 - 鏈新聞 ABMedia",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5WbUQ3UnNNbFJ4RDVRZ2k1MWtxTFJFalJkdFdEaHJ3N1dCZFE3M1JES285dXg4MWgyeWM0TERJbHVuNGpUdlNXNms1WTV2WVhKU29IVmc3Mm55VDlR?oc=5",
-      "date": "2026-12-11T07:59:00+00:00",
-      "source": "鏈新聞 ABMedia",
-      "cat": "模型發布"
-    },
-    {
-      "title": "政府擴大資安情資通報，2027年起透過公協會通知企業，並導入AI健檢 - iThome",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9DcUw3ZHRHOWQ0VWdIa3VORFFBZUpTVkxrZDBPbE1wRlpzTzJLNjcyeUFER3VmSXdXOW1TbkxzdHJUbDNhdXNPUUZKWGVWQQ?oc=5",
-      "date": "2026-12-11T07:46:29+00:00",
-      "source": "iThome",
-      "cat": "企業應用"
     }
   ]
 }
