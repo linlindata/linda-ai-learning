@@ -1,7 +1,14 @@
 {
-  "updated": "2026-12-20T17:44:08.836960+00:00",
+  "updated": "2026-12-20T21:33:54.784312+00:00",
   "errors": [],
   "items": [
+    {
+      "title": "人工智慧競爭決定國家興衰- 國際 - 旺得富理財網",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4yeDZncm9taGxjdnFPbnYtLWVEMzhPTG51bFZWbHpsT2tXaUFmMF84bVhTUTU0UFkxY3RkT0NDOXA1Zk9YZ3l5YmxsMW1UejdWaWdNS2taTXk4Z2M0dERCTUNVUEw0SG5FM2c?oc=5",
+      "date": "2026-12-20T20:29:30+00:00",
+      "source": "旺得富理財網",
+      "cat": "研究技術"
+    },
     {
       "title": "Anthropic封鎖AI研發激怒矽谷大佬！楊立昆帶頭喊告別Claude、馬斯克也發聲 - 鉅亨網",
       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9Xekx2cjQxTUtUeFZWcHZ2dmJxM2M4ekhKM3o5c29IaXpiUTRZbHpoT1BEbS1VRlRuSmJPclFYTEdmam5aMTFDSzMtX0pmcVE?oc=5",
@@ -1676,10 +1683,10 @@
       "cat": "企業應用"
     },
     {
-      "title": "企業財會全面導入AI破六成 僅兩成看見實質成效 - 商傳媒",
+      "title": "企業財會全面導入AI破六成 僅兩成看見實質成效 - 商傳媒 - SUN MEDIA",
       "url": "https://news.google.com/rss/articles/CBMi0gJBVV95cUxPSGhsOHNnYnZuaDhhdWU0X0xlTzJWUHBiMDVyVzVDb0xEUDN1RU1CNmRqUS1jdGV0VWFsWEFUTGZrWk5fNHE2T1VDbkFEcWdxM2NXaldoa29XTjhUZG5NbHY3OGxTU09CNm1HS1p5RVdZQ25QNll1RjZQM1o2X1czZHFMOVV4VWhMeDBxNlV5dnhQb0ptNUdmcVZEclBqcXZhblFidHFoamNXTzdhT0pmUnpDVTFUMDI1RDBSSEo0REZ1WWoxRnRqaXNfcEZFcmFiSk00a1E0VmVxczNIeTIzM0k0bDdJT2dsTjRwbThpQmtkemNZbVFqS3lSOUtlTXNMeXZDQUw4TXFwNDBKTVpSbW83WW5vOFVLTG1tbm9VUy1JVG1vMm9WdEJ3SklIaE5VaG40MENtTEstMV8zX0xCdlJzcUxWNlJpZG8ydzJaMzM0dw?oc=5",
       "date": "2026-12-15T19:25:32+00:00",
-      "source": "商傳媒",
+      "source": "商傳媒 - SUN MEDIA",
       "cat": "企業應用"
     },
     {
@@ -2257,13 +2264,6 @@
       "cat": "工具更新"
     },
     {
-      "title": "認識 Skydive - OpenAI",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA0dkRGVlA2dXIzRkFkREdIaDRyMk5fd3hDc28yeWxuZHRTRlJMQ2wwenROc1dBX3REV2RCOHZ3RGJnNEN0Umo0TjhlZy1TRk93U18yd0hiWGFnZw?oc=5",
-      "date": "2026-12-14T16:47:37+00:00",
-      "source": "OpenAI",
-      "cat": "工具更新"
-    },
-    {
       "title": "資策會數位轉型研究院─FIND中心 - FIND 趨勢",
       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQc053Q0NYS1lFNHdSMVk3S2h4SzEtYWo3SFA5U1VINGdDbk03RzI1YWlocW9uQnZjX1h1VEg4VHZlbFZrNU1YdnpkMFFibzFTY0ZtUlhoaTMzR3E1d2lUam1wQk9oWXNoaFZtaHdoNmFfTk1VYlpwYUEzX1BoYjBPMA?oc=5",
       "date": "2026-12-14T16:33:42+00:00",
@@ -2451,6 +2451,13 @@
       "date": "2026-12-14T08:19:51+00:00",
       "source": "公視新聞",
       "cat": "模型發布"
+    },
+    {
+      "title": "認識 Skydive - OpenAI",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA0dkRGVlA2dXIzRkFkREdIaDRyMk5fd3hDc28yeWxuZHRTRlJMQ2wwenROc1dBX3REV2RCOHZ3RGJnNEN0Umo0TjhlZy1TRk93U18yd0hiWGFnZw?oc=5",
+      "date": "2026-12-14T08:00:00+00:00",
+      "source": "OpenAI",
+      "cat": "工具更新"
     },
     {
       "title": "必須領先中國！Anthropic執行長警告 AI落入獨裁者恐現「這場面」 - 自由財經",
@@ -3493,13 +3500,6 @@
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE85M25CN0h0d1F3Mmk3Y0ZQRHhrMGdDcVhCTzNzYWNuSVdvQ1Fsdkg3cFo0N1UxUm5FV2VmcF9VTU02Njc4eGVOUFd6c1lUdmYzTEE?oc=5",
       "date": "2026-12-11T08:22:31+00:00",
       "source": "蕃新聞",
-      "cat": "Agent 與 MCP"
-    },
-    {
-      "title": "Muse、Claude Duet、Grok Bot⋯誰好用？5款AI代理優缺點比較，免費版不輸付費版！ - 數位時代",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNRV9HcGJqUW95RnpuZElJMHY2RjJOZGJ0SWZOOWp6dVFoRi0zUFZ1X1FqV2djMEhhUmpLNEZiTC03Z1NIYzlZZjMtMEZiWmtkZzRzbVR5dm83cGV1SHBKaHhGTmJZY2hsYi1rT2szem91MjZWYTJOcW12UmJZdWJUV2Nkd3JrUQ?oc=5",
-      "date": "2026-12-11T08:20:00+00:00",
-      "source": "數位時代",
       "cat": "Agent 與 MCP"
     }
   ]
