@@ -1,13 +1,36 @@
 {
-  "updated": "2026-12-20T21:33:54.784312+00:00",
-  "errors": [],
+  "updated": "2026-12-21T01:15:01.378866+00:00",
+  "errors": [
+    "HTTP Error 429: Too Many Requests"
+  ],
   "items": [
+    {
+      "title": "Meta開放Muse即時語音模型，語音評測與Gemini 4 Live同分且成本低66% - iThome",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE90cFVmeFBtVlBIM3VXTktuVlQ4eURYazg0T2RMWGNEc3NHZlBwUzZiZFE2bGlyQXpRU3NsamNyakkwS0N2dUZTYUtGZGg2dw?oc=5",
+      "date": "2026-12-21T01:05:31+00:00",
+      "source": "iThome",
+      "cat": "模型發布"
+    },
+    {
+      "title": "人人都買得到 AI 模型，行為數據才是企業難以被複製的競爭優勢 - TechNews 科技新報",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5OSFAtM3k5Sk1ENkF3TzBMMTJkRUVXYmlKemNULUlfUXBCU0k1Qi1rVHZVeE91UXJhaTV2cGE5UEhjQTRSblBVR0dyUWcxd25TX3dlVE11ZzdENVFaTUtqNy13ajlRNGw3NEZvY2M1aU5MTVpzVHlscG5ZZUc?oc=5",
+      "date": "2026-12-20T23:20:59+00:00",
+      "source": "TechNews 科技新報",
+      "cat": "企業應用"
+    },
     {
       "title": "人工智慧競爭決定國家興衰- 國際 - 旺得富理財網",
       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4yeDZncm9taGxjdnFPbnYtLWVEMzhPTG51bFZWbHpsT2tXaUFmMF84bVhTUTU0UFkxY3RkT0NDOXA1Zk9YZ3l5YmxsMW1UejdWaWdNS2taTXk4Z2M0dERCTUNVUEw0SG5FM2c?oc=5",
       "date": "2026-12-20T20:29:30+00:00",
       "source": "旺得富理財網",
       "cat": "研究技術"
+    },
+    {
+      "title": "AI模型成本降到腰斬，Google與OpenAI誰先吃到使用量-美股財經週報 - 阿筠 - CMoney投資網誌",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOU0lsZUdjZ3NjS0JxSUMwRzNqZ1ZPMk5nRVVBRndWUnpBUjJlUGVCMzVhQnFJTlFpZU43aENoNUI4TERySnVUc0pVTFI4azFpUnhZWGZTTmg5MGE2U1ZXUVdyX0h3RDVocElPQ1hmTW94YlRMQWI5SGlPdDJyRXFOT0VtLUc2QQ?oc=5",
+      "date": "2026-12-20T11:42:46+00:00",
+      "source": "CMoney投資網誌",
+      "cat": "模型發布"
     },
     {
       "title": "Anthropic封鎖AI研發激怒矽谷大佬！楊立昆帶頭喊告別Claude、馬斯克也發聲 - 鉅亨網",
@@ -416,7 +439,7 @@
       "cat": "Agent 與 MCP"
     },
     {
-      "title": "Box深度結盟Anthropic AI Agent可直讀修改企業文件- 科技新聞 - PChome Online 新聞",
+      "title": "Box深度結盟Anthropic AI Agent可直讀修改企業文件 - PChome Online 新聞",
       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNWlkwdjVpLS1iUkRjMzBlUDhkZ05McEhfeC1RR0Z6ckIwQ0x4cjhFMEYxdUdmWXBlUTQzWnhUN0J5TkljaFJPSkNkaTk1cVhvcVhTVXFBbExTWVNwamVZZFR6SDhKRE13UjFjQlc0ZGpmZ1N2VDJwX3dzblFaNzlReDhOUkhSWXdjc3NtOA?oc=5",
       "date": "2026-12-18T10:52:19+00:00",
       "source": "PChome Online 新聞",
@@ -486,7 +509,7 @@
       "cat": "企業應用"
     },
     {
-      "title": "Claude Duet是什麼？與Meta Muse差在哪？功能、費用與使用教學－商周頭條｜商周 - 商業周刊",
+      "title": "Claude Duet是什麼？與Meta Muse差在哪？功能、費用與使用教學 - 商業周刊",
       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE0zUk5BSml1LWVFQkNuODVob3hER1VCcUw5aHY0WGlYbDI4MUFndDcyWERMclVBRlZYdjlmWkNFa2FjTnIxN2VmRngyaEc5RlVhTGVoTHRsWGZBT3RRSlRxWWROSzVvZw?oc=5",
       "date": "2026-12-18T05:54:57+00:00",
       "source": "商業周刊",
@@ -889,7 +912,7 @@
       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQWEdraVNKS0JRbllGTlVLd2E0Z09VMmFQY0M2Q3NWQ0FPMkhsaVFUdjNsV3lTdzIzeEVYUF9CRzBhblg3QmtKcXh2dHA0bk1kbGs0M2ptSjIyZG9md3NtQlJJTzh2c2RvMGlNTzdUeDZrbmxVYUZfN1BPaDVGYkdIY3RJSlNJajUyMG1XU0liaVJtZw?oc=5",
       "date": "2026-12-17T05:16:09+00:00",
       "source": "台視全球資訊網",
-      "cat": "研究技術"
+      "cat": "企業應用"
     },
     {
       "title": "AI訓練爬蟲請求量逼近搜尋爬蟲，Claude躍居AI代理人之首 - iThome",
@@ -974,6 +997,13 @@
       "date": "2026-12-17T03:08:45+00:00",
       "source": "PChome Online 新聞",
       "cat": "Agent 與 MCP"
+    },
+    {
+      "title": "AI 導入後想裁員？ 德勤商務法律：企業安置義務成關鍵 - 聚財網",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1ZSWV1UGkzYTZCakZqVUp5MUZUTHFmVUVjaHRydzBPUDRpZkNhZ3Z1N2JsU0tlZGdEYy1ReHdxMEMwcVZPVHA5Yk9TSlc?oc=5",
+      "date": "2026-12-17T03:01:13+00:00",
+      "source": "聚財網",
+      "cat": "企業應用"
     },
     {
       "title": "AI 導入後想裁員？ 德勤商務法律：企業安置義務成關鍵 - UDN",
@@ -1876,7 +1906,7 @@
       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1WWHRBZmRjMTdxbjVWM1RybXVKcmNuOUR3VHAtU0ctRmpld1dDcW9CSUQ5dV9TWlA4eHpfN0pxTTc0TXh4SE8zcTcyOHltLUNHTk1iMldVTkc?oc=5",
       "date": "2026-12-15T08:51:47+00:00",
       "source": "勞動部全球資訊網",
-      "cat": "研究技術"
+      "cat": "企業應用"
     },
     {
       "title": "勞動部發布「雇主運用人工智慧之勞動權益保障指引」 掌握AI的創新與效益，保障勞動者權益 - 勞動部全球資訊網",
@@ -3473,34 +3503,6 @@
       "date": "2026-12-11T09:18:45+00:00",
       "source": "鉅亨網",
       "cat": "研究技術"
-    },
-    {
-      "title": "攸泰衛星應用營收倍增 深化邊緣AI技術拓新興應用 - TradingView",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE91N0U2MXJZSTRic0dzZ1hEb190elg5X3ZsX2xjNUM4UHg5eWJSLVN3RHlmUzJQTlpHMzYzRmVHNzBlSXczTjRBT3pDeERnWm0zYlJtc0R4WWQ2cEZicWJMMXczbHFYdw?oc=5",
-      "date": "2026-12-11T09:18:45+00:00",
-      "source": "TradingView",
-      "cat": "研究技術"
-    },
-    {
-      "title": "AI導入有做卻沒效？先行智庫揭企業轉型三大關鍵，讓AI投資真正創造價值 - 天下雜誌",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBvYjd1Nk1qVzVsUTZ4eTIxelhvZnE1TkVMMkVYeWtEd1JhSnViYm1kajdhZktuODhvQk55dlhUMjdTaXlpRkd1YXFZeU8wQQ?oc=5",
-      "date": "2026-12-11T08:26:37+00:00",
-      "source": "天下雜誌",
-      "cat": "企業應用"
-    },
-    {
-      "title": "【北美智權報】串聯南台灣雙算力核心！沙崙「智慧創新算力中心」正式動土，預計2029年啟用| 2026 年 12 月 11 日 - 北美智權",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFB3X0FGS192M1FEczR4VUVtV1lVVlBlX2pYeEFLTWNEcmhwV05aRGtRS3JjMXlhYlRBdS15SjY2YzlVenVjV2hyRw?oc=5",
-      "date": "2026-12-11T08:23:40+00:00",
-      "source": "北美智權",
-      "cat": "研究技術"
-    },
-    {
-      "title": "從ChatGPT到AI Agent 企業如何迎戰經營變革？臺大解析AI時代致勝策略 - 蕃新聞",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE85M25CN0h0d1F3Mmk3Y0ZQRHhrMGdDcVhCTzNzYWNuSVdvQ1Fsdkg3cFo0N1UxUm5FV2VmcF9VTU02Njc4eGVOUFd6c1lUdmYzTEE?oc=5",
-      "date": "2026-12-11T08:22:31+00:00",
-      "source": "蕃新聞",
-      "cat": "Agent 與 MCP"
     }
   ]
 }
